@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "eslint": "8.57.1",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "4.2.5",
     "prettier": "2.8.8"
   }
