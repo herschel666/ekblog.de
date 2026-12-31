@@ -10,8 +10,8 @@
     "fmt:check": "npm run _fmt -- --check"
   },
   "dependencies": {
-    "@babel/core": "7.29.21",
-    "@babel/preset-env": "7.29.20",
+    "@babel/core": "8.1.9",
+    "@babel/preset-env": "8.1.5",
     "@rollup/plugin-babel": "7.2.1",
     "core-js": "3.52.0",
     "rollup": "2.80.0",
